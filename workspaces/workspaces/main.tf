@@ -29,5 +29,5 @@ resource "tfe_workspace" "aks" {
   auto_apply = true
 
   // Configure Terraform version
-  terraform_version = "1.17.2"
+  terraform_version = "1.17.3"
 }
